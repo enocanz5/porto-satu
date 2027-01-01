@@ -49,8 +49,6 @@ if (tombolTema) {
 }
 
 
-
-
 requestDB.onsuccess = (event) => {
     database = event.target.result;
     tampilkanSemuaGaleri();
