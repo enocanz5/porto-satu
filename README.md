@@ -21,20 +21,29 @@ Menjadi media untuk memperkenalkan identitas, minat, kemampuan, dan perjalanan p
 Menggunakan GitHub Pages sehingga website dapat diakses secara publik melalui internet.
 
 B. Fitur fitur pada js
-1. Dark Mode & Light Mode
-Memungkinkan pengunjung mengganti tampilan website dari mode terang ke mode gelap secara interaktif tanpa harus memuat ulang halaman.
+1. Hamburger Menu
+Menyediakan navigasi interaktif untuk membuka dan menutup menu. Ikon berubah dari ☰ menjadi ✕ ketika menu dibuka, serta dilengkapi atribut aksesibilitas aria-expanded.
 
-2. Dynamic Theme Switching
-Mengubah kombinasi warna elemen website berdasarkan tema yang dipilih sehingga tampilan tetap konsisten.
+2. Dark Mode & Light Mode
+Memungkinkan pengunjung mengganti tema website antara mode terang dan gelap sesuai kenyamanan.
 
-3. Interactive Navigation
-Memberikan interaksi pada menu navigasi untuk memudahkan pengunjung berpindah ke bagian Home, Project & Keahlian, dan Kontak.
+3. Theme Preference Storage
+Menyimpan pilihan tema menggunakan Local Storage sehingga preferensi pengguna tetap diterapkan ketika website dibuka kembali.
 
-4. Smooth Scrolling
-Memberikan efek perpindahan halaman yang lebih halus ketika pengunjung memilih menu atau tombol menuju bagian tertentu.
+4. Contact Form Validation
+Memvalidasi nama, email, dan pesan untuk memastikan data yang dimasukkan sesuai ketentuan sebelum dinyatakan valid.
 
-5. Interactive Button
-Memberikan respons pada tombol seperti Lihat Karya Saya dan Hubungi Saya ketika diklik.
+5. Image Upload
+Memungkinkan penambahan gambar ke dalam galeri proyek dan keahlian melalui file dari perangkat pengguna namun belum bisa menyimnpan karena belum memiliki database.
 
-6. Theme Toggle Interaction
-Menyediakan tombol khusus untuk mengganti tema website secara langsung melalui interaksi pengguna.
+7. Drag & Drop Upload
+Memungkinkan pengguna menambahkan gambar dengan menarik dan melepaskan file langsung ke area unggah.
+
+8. Image File Validation
+Memeriksa format gambar JPG, JPEG, PNG, WEBP, dan GIF dengan batas ukuran maksimal 5 MB per gambar.
+
+9. Dynamic Gallery Management
+Memungkinkan pengguna menambahkan, menampilkan, dan menghapus gambar proyek maupun keahlian secara dinamis.
+
+10. Dynamic Copyright Year
+Memperbarui tahun hak cipta secara otomatis berdasarkan tahun berjalan.
