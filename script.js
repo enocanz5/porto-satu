@@ -49,21 +49,7 @@ if (tombolTema) {
 }
 
 
-// databaase gambar
 
-let database;
-
-const requestDB = indexedDB.open("enoPortfolio", 1);
-
-requestDB.onupgradeneeded = (event) => {
-    database = event.target.result;
-
-    if (!database.objectStoreNames.contains("gambar")) {
-        database.createObjectStore("gambar", {
-            keyPath: "id"
-        });
-    }
-};
 
 requestDB.onsuccess = (event) => {
     database = event.target.result;
